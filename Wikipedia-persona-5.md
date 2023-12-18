@@ -42,3 +42,17 @@ Persona 5 tiene una serie de finales malos que pueden ocurrir, los principales f
 * **Hacer un trato con el Dios falso**: El protagonista llega a un acuerdo con Yaldabaoth, y el mundo vuelve a su forma normal no infernal, aunque las personas que lo integran son "masas distorsionadas". Los Ladrones Fantasma son alabados y ganan fama. Sin embargo, las personas están atrapadas por su falta de libre albedrío, abandonando su capacidad de pensar por sí mismas. El protagonista sonríe maliciosamente al final, lo que indica que él también se ha convertido en un títere del dios falso. Al igual que el desencadenante de final malo anterior, si el protagonista acepta llegar a un acuerdo con Yaldabaoth, le dirá al protagonista que confirme dos veces su acuerdo.
 
 <img src="https://i.pinimg.com/originals/e5/79/b3/e579b335788affb543a188d1a8f9e61c.gif">
+
+## Fin del juego
+
+El jugador también puede obtener escenas únicas, seguidas de un Fin del Juego, si los Palacios no se completan a tiempo y si el jugador no cumple con una fecha límite, se le da la opción de regresar una semana antes o regresar al menú principal para cargar una partida guardada.
+
+En estas escenas del juego, la policía viene al café y arresta al protagonista, la razón del arresto del protagonista y la reacción de Sojiro depende del Palacio. La escena avanza rápidamente hacia el interrogatorio de Sae, donde se le acaba el tiempo y determina que el protagonista está demasiado drogado para recordar los eventos correctamente. Akechi, como figura misteriosa, entra en la sala de interrogatorios después de que ella se va y asesina al protagonista.
+
+* **No completar el Palacio de Kamoshida antes del 2 de mayo**: Kamoshida presenta cargos contra el protagonista y manipula a la junta escolar para que lo expulsen a él, Ryuji y Mishima.
+* **No completar el Palacio de Madarame antes del 5 de junio**: Madarame presenta cargos contra el protagonista, después de denunciar a los Ladrones Fantasmas por invadir su casa.
+* **No completar el Palacio de Kaneshiro antes del 9 de julio**: Makoto es fuertemente drogada y apalizada en una tienda de servicios ilegales, murmurando delirantemente el nombre del protagonista y haciendo que la policía piense que el protagonista le hizo esto.
+* **No completar el Palacio de Futaba antes del 21 de agosto**: El protagonista está acusado de coerción, chantaje y también es sospechoso de ser un Ladrón Fantasma. Sojiro también es arrestado por albergar y ayudar a un criminal.
+* **No completar el Palacio de Okumura antes del 11 de octubre y el Palacio de Niijima antes del 20 de noviembre**: La policía recibe una denuncia anónima que afirma que el protagonista es el líder de los Ladrones Fantasma.
+* **No llegar hasta Okumura en 10 minutos o vencerlo en 30 minutos**: Si el grupo tarda más de 10 minutos en llegar a Okumura durante la infiltración final de su Palacio o más de 30 minutos para derrotarlo, él escapará a través de la nave espacial y los Ladrones Fantasma morirán en la explosión del Palacio.
+* **No completar el Palacio de Shido antes del 18 de diciembre**: Akechi lleva a la policía al ático del Café Leblanc, con Sojiro bajo custodia, para arrestar al protagonista por fingir su muerte y dispararle a un oficial. Esta escena tiene lugar independientemente de si Akechi ha sido derrotado en el Palacio de Shido.
