@@ -23,6 +23,8 @@ El objetivo de los Ladrones Fantasma de Corazones es infiltrarse en los Palacios
 
 A medida que los Ladrones Fantasma de Corazones enfrentan y reforman a individuos corruptos, descubren una conspiración más grande relacionada con un lugar llamado "Mementos" y la manifestación de la voluntad colectiva de la sociedad. Se enfrentan a sombras poderosas, entidades oscuras que representan las partes negativas de la psique humana.
 
+<img src="https://64.media.tumblr.com/e2bc0ac4caf0891b502d60c34a82dde8/f674ef6aab90ac2d-d0/s640x960/aff6adea26eb3070fda63be8776f8d8073bd10b4.gif">
+
 La trama se complica cuando los Ladrones descubren la conexión entre los Palacios y el mundo real y cómo los eventos sobrenaturales están relacionados con la corrupción moral en la sociedad. La historia también explora temas profundos como la injusticia, la opresión, el poder y la redención.
 
 A medida que los Ladrones Fantasma de Corazones luchan contra fuerzas más grandes y más oscuras, también experimentan el crecimiento personal y desarrollan fuertes lazos de amistad. La historia culmina en enfrentamientos épicos, revelaciones impactantes y la búsqueda de la verdad detrás de los eventos sobrenaturales que afectan a la ciudad de Tokio.
