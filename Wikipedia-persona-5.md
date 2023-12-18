@@ -9,4 +9,20 @@ _Eres un esclavo ¿Quieres la emancipación?_
 
 Para buscar la libertad, la liberación y la justicia, viven dos vidas, una como estudiantes normales y otra como los infames [Ladrones Fantasma de Corazones](https://megamitensei.fandom.com/es/wiki/Ladrones_Fantasma_de_Corazones). Usando una misteriosa aplicación de móvil y un gato que puede transformarse en una furgoneta, emprenden aventuras fantásticas utilizando poderes de otro mundo para entrar en los corazones de las personas (específicamente, los adultos corruptos en posiciones de poder) con el fin de reformarlos y transformarlos. Los Ladrones Fantasma se dan cuenta de que la sociedad obliga a las personas a usar máscaras para proteger sus vulnerabilidades internas y, literalmente, arrancándose la máscara protectora para desatar a sus Personas y confrontar a su ser interior, los héroes despiertan su poder interior y lo usan para ayudar a los necesitados. En última instancia, el grupo de los Ladrones Fantasma busca cambiar su mundo cotidiano para que coincida con su percepción, terminar con la esclavitud y ver a través de las máscaras que usa la sociedad moderna.
 
+## Historia
+
+Persona 5 sigue la historia de un estudiante de secundaria japonés llamado Ren Amamiya, quien es transferido a la Academia Shujin después de ser acusado falsamente de un crimen. Adoptando el nombre en clave de "Joker," Ren descubre que posee la capacidad de ingresar a un reino mental conocido como "Palacios," donde los deseos distorsionados de las personas se manifiestan como mundos surrealistas.
+
+<img src="https://i.pinimg.com/originals/c2/15/5c/c2155ca546bb8e088c780bab3fe1718e.gif">
+
+Ren forma una camarilla de estudiantes con habilidades similares a las suyas, conocidos como los Ladrones Fantasma de Corazones. El grupo incluye a su amiga infatigable, Ann Takamaki; al brillante pero excéntrico estudiante Ryuji Sakamoto; al inteligente hacker Futaba Sakura; al atleta y artista Yusuke Kitagawa; y a la médico y exiliada Haru Okumura.
+
+El objetivo de los Ladrones Fantasma de Corazones es infiltrarse en los Palacios, robar los "tesoros" que representan los deseos corruptos de sus objetivos y cambiar sus corazones para redimirlos. Su principal antagonista es el misterioso y manipulador figura conocida como "El Jefe."
+
+A medida que los Ladrones Fantasma de Corazones enfrentan y reforman a individuos corruptos, descubren una conspiración más grande relacionada con un lugar llamado "Mementos" y la manifestación de la voluntad colectiva de la sociedad. Se enfrentan a sombras poderosas, entidades oscuras que representan las partes negativas de la psique humana.
+
+La trama se complica cuando los Ladrones descubren la conexión entre los Palacios y el mundo real y cómo los eventos sobrenaturales están relacionados con la corrupción moral en la sociedad. La historia también explora temas profundos como la injusticia, la opresión, el poder y la redención.
+
+A medida que los Ladrones Fantasma de Corazones luchan contra fuerzas más grandes y más oscuras, también experimentan el crecimiento personal y desarrollan fuertes lazos de amistad. La historia culmina en enfrentamientos épicos, revelaciones impactantes y la búsqueda de la verdad detrás de los eventos sobrenaturales que afectan a la ciudad de Tokio.
+
 
