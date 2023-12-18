@@ -19,6 +19,8 @@ Ren forma una camarilla de estudiantes con habilidades similares a las suyas, co
 
 El objetivo de los Ladrones Fantasma de Corazones es infiltrarse en los Palacios, robar los "tesoros" que representan los deseos corruptos de sus objetivos y cambiar sus corazones para redimirlos. Su principal antagonista es el misterioso y manipulador figura conocida como "El Jefe."
 
+<img src="https://static.wikia.nocookie.net/megamitensei/images/8/84/KillshotOfLove.gif/revision/latest?cb=20231003162954">
+
 A medida que los Ladrones Fantasma de Corazones enfrentan y reforman a individuos corruptos, descubren una conspiración más grande relacionada con un lugar llamado "Mementos" y la manifestación de la voluntad colectiva de la sociedad. Se enfrentan a sombras poderosas, entidades oscuras que representan las partes negativas de la psique humana.
 
 La trama se complica cuando los Ladrones descubren la conexión entre los Palacios y el mundo real y cómo los eventos sobrenaturales están relacionados con la corrupción moral en la sociedad. La historia también explora temas profundos como la injusticia, la opresión, el poder y la redención.
