@@ -73,17 +73,17 @@ En estas escenas del juego, la policía viene al café y arresta al protagonista
 
 ## Personajes secundarios
 
-* **Igor**: El hombre que controla la Velvet Room.
-* **Caroline y Justine**: Las dos jóvenes ayudantes de Igor en la Velvet Room. Ambas usan un parche en un ojo y un traje azul de guardia de prisión. Justine tiene una larga trenza y Caroline tiene moños en el pelo.
-* **Sojiro Sakura**: Dueño del Café Leblanc, es amigo de los padres del Ren y lo cuida mientras está en Tokio.
-* **Tae Takemi**: Dueño de la Clínica Médica Takemi en Yongen-Jaya. Ella cree en su propia teoría farmacéutica y vende recetas legales a sus pacientes en secreto.
-* **Munehisa Iwai**: El dueño de la tienda de airsoft, "Untouchable" en Shibuya. Es el principal vendedor de equipo de los Ladrones Fantasma.
-* **Yuuki Mishima**: Un estudiante de segundo año del Instituto Shujin. Él crea y administra la Web del Fantasma Aficionado, que alberga encuestas y solicitudes anónimas para los Ladrones Fantasma.
-* **Sadayo Kawakami**: Profesor de japonés y tutora de clase la 2-D en el Instituto Shujin. Debido a la reputación manchada de Ren por sus antecedentes penales, Kawakami no lo tiene en alta estima inicialmente.
-* **Ichiko Ohya**: Una periodista/paparazzi que escribe chismes. Parecía ser más idealista en el pasado, creyendo en informes veraces, a lo largo del juego escribirá artículos positivos de los Ladrones Fantasma.
-* **Chihaya Mifune**: Una adivino del tarot que dirige un puesto de adivinación en Shinjuku. Se rumorea que es una verdadera adivina, pero parece recomendar piedras sospechosas. Cree que el destino de los demás es absoluto hasta qué conoce a los Ladrones Fantasma.
-* **Hifumi Togo**: Una joven estudiante que posee el título de campeona en la Liga Femenina de shogi. En el fondo ella parece ser una apasionada por el shogi.
-* **Shinya Oda**: Un niño de primaria que visita los recreativos Gigolo en Akihabara. Es conocido como el genio de los juegos llamado "El Rey".
-* **Toranosuke Yoshida**: Un ex político que habla en las calles de Shibuya. Perdió su trabajo después de una serie de escándalos de corrupción, por los cuales es apodado "Perdedor Tora". A pesar de esto, se toma en serio el cambio de país y sus habilidades para hablar son auténticas.
-* **Sae Niijima**: La hermana mayor de Makoto y fiscal que es responsable del caso de los Ladrones Fantasma de Corazones.
-* **Masayoshi Shido**: Un político poderoso que quiere convertirse en el próximo Primer Ministro de Japón. Ren tiene la sensación de haberlo encontrado en algún lugar antes de los eventos del juego.
+* **[Igor](https://megamitensei.fandom.com/es/wiki/Igor)**: El hombre que controla la Velvet Room.
+* **[Caroline y Justine](https://megamitensei.fandom.com/es/wiki/Caroline_y_Justine)**: Las dos jóvenes ayudantes de Igor en la Velvet Room. Ambas usan un parche en un ojo y un traje azul de guardia de prisión. Justine tiene una larga trenza y Caroline tiene moños en el pelo.
+* **[Sojiro Sakura](https://megamitensei.fandom.com/es/wiki/Sojiro_Sakura)**: Dueño del Café Leblanc, es amigo de los padres del Ren y lo cuida mientras está en Tokio.
+* **[Tae Takemi](https://megamitensei.fandom.com/es/wiki/Tae_Takemi)**: Dueño de la Clínica Médica Takemi en Yongen-Jaya. Ella cree en su propia teoría farmacéutica y vende recetas legales a sus pacientes en secreto.
+* **[Munehisa Iwai](https://megamitensei.fandom.com/es/wiki/Munehisa_Iwai)**: El dueño de la tienda de airsoft, "Untouchable" en Shibuya. Es el principal vendedor de equipo de los Ladrones Fantasma.
+* **[Yuuki Mishima](https://megamitensei.fandom.com/es/wiki/Yuuki_Mishima)**: Un estudiante de segundo año del Instituto Shujin. Él crea y administra la Web del Fantasma Aficionado, que alberga encuestas y solicitudes anónimas para los Ladrones Fantasma.
+* **[Sadayo Kawakami](https://megamitensei.fandom.com/es/wiki/Sadayo_Kawakami)**: Profesor de japonés y tutora de clase la 2-D en el Instituto Shujin. Debido a la reputación manchada de Ren por sus antecedentes penales, Kawakami no lo tiene en alta estima inicialmente.
+* **[Ichiko Ohya](https://megamitensei.fandom.com/es/wiki/Ichiko_Ohya)**: Una periodista/paparazzi que escribe chismes. Parecía ser más idealista en el pasado, creyendo en informes veraces, a lo largo del juego escribirá artículos positivos de los Ladrones Fantasma.
+* **[Chihaya Mifune](https://megamitensei.fandom.com/es/wiki/Chihaya_Mifune)**: Una adivino del tarot que dirige un puesto de adivinación en Shinjuku. Se rumorea que es una verdadera adivina, pero parece recomendar piedras sospechosas. Cree que el destino de los demás es absoluto hasta qué conoce a los Ladrones Fantasma.
+* **[Hifumi Togo](https://megamitensei.fandom.com/es/wiki/Hifumi_Togo)**: Una joven estudiante que posee el título de campeona en la Liga Femenina de shogi. En el fondo ella parece ser una apasionada por el shogi.
+* **[Shinya Oda](https://megamitensei.fandom.com/es/wiki/Shinya_Oda)**: Un niño de primaria que visita los recreativos Gigolo en Akihabara. Es conocido como el genio de los juegos llamado "El Rey".
+* **[Toranosuke Yoshida](https://megamitensei.fandom.com/es/wiki/Toranosuke_Yoshida)**: Un ex político que habla en las calles de Shibuya. Perdió su trabajo después de una serie de escándalos de corrupción, por los cuales es apodado "Perdedor Tora". A pesar de esto, se toma en serio el cambio de país y sus habilidades para hablar son auténticas.
+* **[Sae Niijima](https://megamitensei.fandom.com/es/wiki/Sae_Niijima)**: La hermana mayor de Makoto y fiscal que es responsable del caso de los Ladrones Fantasma de Corazones.
+* **[Masayoshi Shido](https://megamitensei.fandom.com/es/wiki/Masayoshi_Shido)**: Un político poderoso que quiere convertirse en el próximo Primer Ministro de Japón. Ren tiene la sensación de haberlo encontrado en algún lugar antes de los eventos del juego.
