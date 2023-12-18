@@ -29,4 +29,4 @@ La trama se complica cuando los Ladrones descubren la conexión entre los Palaci
 
 A medida que los Ladrones Fantasma de Corazones luchan contra fuerzas más grandes y más oscuras, también experimentan el crecimiento personal y desarrollan fuertes lazos de amistad. La historia culmina en enfrentamientos épicos, revelaciones impactantes y la búsqueda de la verdad detrás de los eventos sobrenaturales que afectan a la ciudad de Tokio.
 
-
+<img src="https://i.pinimg.com/originals/82/f0/03/82f003995ba08efa895849e637a4a913.gif">
