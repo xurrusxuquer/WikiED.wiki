@@ -1,1 +1,5 @@
-Bienvenido a la wikipedia de Persona 5
+# Persona 5
+
+_Eres un esclavo ¿Quieres la emancipación?_  
+―Trailer de Persona 5
+
