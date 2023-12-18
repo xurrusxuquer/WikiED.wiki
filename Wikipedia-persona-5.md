@@ -30,3 +30,9 @@ La trama se complica cuando los Ladrones descubren la conexión entre los Palaci
 A medida que los Ladrones Fantasma de Corazones luchan contra fuerzas más grandes y más oscuras, también experimentan el crecimiento personal y desarrollan fuertes lazos de amistad. La historia culmina en enfrentamientos épicos, revelaciones impactantes y la búsqueda de la verdad detrás de los eventos sobrenaturales que afectan a la ciudad de Tokio.
 
 <img src="https://i.pinimg.com/originals/82/f0/03/82f003995ba08efa895849e637a4a913.gif">
+
+## Finales Malos
+
+Persona 5 tiene una serie de finales malos que pueden ocurrir, los principales finales malos se basan en decisiones incorrectas tomadas por el jugador. En ambos finales, la música para las Profundidades de Mementos Depths, "Freedom and Security" suena en los créditos y un "END" rojo. La activación de estos finales malos desbloqueará New Game Plus ya que el juego se considera completado, pero el protagonista no recibirá ninguna bonificación después de la fecha del mal final en el juego.
+
+⋅⋅* **Vender a tus amigos**: Durante el interrogatorio con Sae, el protagonista hace un trato con ella para revelar sus cómplices. Akechi llega y convence a Sae para que se vaya. Akechi mata a un guardia de policía y dispara al protagonista en la cabeza, haciendo parecer que la escena es un suicidio. El protagonista se encuentra en la Velvet Room, donde los residentes lo regañan por no completar su rehabilitación. Igor le dice que la ruina vendrá momentáneamente y confinará al protagonista en su celda por el resto de su vida. Si el jugador elige las decisiones incorrectas que llevarían al protagonista a vender a sus cómplices, aparecerá un mensaje preguntándole si está seguro de que está tomando las decisiones correctas, para evitar que desencadene este final por error, ya que el jugador podría de lo contrario, ganar la confianza de Sae con la información.
